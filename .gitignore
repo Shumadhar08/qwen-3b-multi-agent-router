@@ -1,0 +1,10 @@
+# Virtual Environment
+.venv/
+__pycache__/
+
+# Mac System Files
+.DS_Store
+
+# Heavy Model Weights (Hosted on HF instead)
+adapters/
+*.safetensors
